@@ -4,7 +4,26 @@ A golf round tracker I built for my iPhone. I wanted to log rounds hole by hole 
 
 ## Screenshots
 
-_Coming soon._
+### Home, History, Trends
+
+<p>
+  <img src="docs/screenshots/home.png" width="250" alt="Home">
+  <img src="docs/screenshots/history.png" width="250" alt="History">
+  <img src="docs/screenshots/trends.png" width="250" alt="Trends">
+</p>
+
+### Playing a round
+
+<p>
+  <img src="docs/screenshots/round-deep.png" width="250" alt="Deep mode hole">
+  <img src="docs/screenshots/sheet-tee.png" width="250" alt="Tee shot sheet">
+  <img src="docs/screenshots/sheet-yards.png" width="250" alt="Approach distance sheet">
+</p>
+<p>
+  <img src="docs/screenshots/sheet-approach.png" width="250" alt="Approach sheet">
+  <img src="docs/screenshots/sheet-penalties.png" width="250" alt="Penalties sheet">
+  <img src="docs/screenshots/summary.png" width="250" alt="Round summary">
+</p>
 
 ## What it does
 

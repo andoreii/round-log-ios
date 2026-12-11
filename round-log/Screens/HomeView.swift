@@ -90,16 +90,16 @@ struct HomeView: View {
 
     private var header: some View {
         HStack(spacing: 10) {
-            LogoMark(size: 44)
-            Spacer()
             GlassCircleButton(systemImage: "pencil", size: 44, iconSize: 17, weight: .medium, label: "Edit course") {
                 if let c = current { router.path.append(.editCourse(c)) }
             }
             .disabled(current == nil)
+            Spacer()
             GlassCircleButton(systemImage: "plus", size: 44, iconSize: 17, weight: .medium, label: "New course") {
                 router.path.append(.newCourse)
             }
         }
+        .overlay { LogoMark(size: 44) }
         .padding(.horizontal, 16)
         .frame(height: 60)
     }
