@@ -1,0 +1,4 @@
+{
+  "supabase/migrations/20261210000000_init.sql": 25,
+  "supabase/migrations/20261210000001_course_tombstone_cascades.sql": 3
+}

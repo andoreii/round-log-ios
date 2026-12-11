@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Secrets: copy Secrets.example.swift to round-log/App/Secrets.swift
+round-log/App/Secrets.swift
+.env
+.env.*
+
+# Supabase CLI
+supabase/.temp/
+supabase/.branches/
+
+# Editors
+.vscode/
+.idea/
+*.swp

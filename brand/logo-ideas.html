@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>round-log — nine marks</title>
+<meta name="description" content="Nine logo directions for round-log: three abstract marks, three paper marks and three pets.">
+<meta name="theme-color" content="#FBFBFA">
+<style>
+  @font-face { font-family: Inter; src: url(../round-log/Fonts/Inter-Light.ttf); font-weight: 300; }
+  @font-face { font-family: Inter; src: url(../round-log/Fonts/Inter-Regular.ttf); font-weight: 400; }
+  @font-face { font-family: Inter; src: url(../round-log/Fonts/Inter-Medium.ttf); font-weight: 500; }
+  @font-face { font-family: Inter; src: url(../round-log/Fonts/Inter-SemiBold.ttf); font-weight: 600; }
+  @font-face { font-family: Inter; src: url(../round-log/Fonts/Inter-ExtraBold.ttf); font-weight: 800; }
+  @font-face { font-family: Mono; src: url(../round-log/Fonts/JetBrainsMono-Regular.ttf); font-weight: 400; }
+
+  :root {
+    --paper: #FBFBFA;
+    --stone: #F0F0EE;
+    --ink: #111111;
+    --ink-soft: #3A3A38;
+    --muted: #6F6F6B;
+    --hairline: #E3E3E1;
+    --accent: #EE7A2F;
+    --pet: var(--accent);
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  }
+  html[data-pets="ink"] { --pet: var(--ink); }
+
+  * { box-sizing: border-box; }
+  ::selection { background: var(--ink); color: var(--paper); }
+  html { background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+  body {
+    margin: 0;
+    font: 400 15px/1.5 Inter, system-ui, sans-serif;
+    font-feature-settings: "ss01", "cv11";
+  }
+  .wrap { width: min(1240px, 100% - 48px); margin-inline: auto; }
+
+  header.top {
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 24px;
+    padding: 72px 0 56px;
+  }
+  h1 {
+    margin: 0;
+    font-weight: 800; font-size: clamp(44px, 6vw, 76px); line-height: .95; letter-spacing: -0.04em;
+  }
+  h1 span { color: var(--muted); font-weight: 300; }
+  .lede { margin: 18px 0 0; max-width: 46ch; color: var(--ink-soft); font-size: 17px; font-weight: 300; }
+
+  .seg {
+    display: inline-flex; padding: 3px; border-radius: 999px; background: var(--stone);
+    font: 400 12px/1 Mono, ui-monospace, monospace; flex: none;
+  }
+  .seg button {
+    font: inherit; color: var(--muted); background: none; border: 0; cursor: pointer;
+    padding: 10px 14px; border-radius: 999px; min-height: 36px;
+    transition: color 160ms ease, background-color 160ms ease, transform 160ms var(--ease-out);
+  }
+  .seg button[aria-pressed="true"] { background: var(--paper); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+  .seg button:active { transform: scale(0.96); }
+  .seg button:focus-visible, .dl:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+  section { padding: 8px 0 72px; }
+  .group-head {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 24px;
+    border-top: 1px solid var(--hairline); padding-top: 18px; margin-bottom: 22px;
+  }
+  h2 { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
+  .group-head p { margin: 0; color: var(--muted); font-size: 14px; max-width: 52ch; text-align: right; }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) {
+    .grid { grid-template-columns: 1fr; }
+    header.top { flex-direction: column; align-items: flex-start; padding-top: 48px; }
+    .group-head { flex-direction: column; gap: 6px; }
+    .group-head p { text-align: left; }
+  }
+
+  .tile { margin: 0; }
+  .stage {
+    position: relative; aspect-ratio: 1; border-radius: 22px; background: var(--stone);
+    display: grid; place-items: center; color: var(--ink); --ground: var(--stone);
+    overflow: hidden;
+  }
+  .stage svg { width: 52%; height: auto; overflow: visible; }
+  .no {
+    position: absolute; top: 16px; left: 18px;
+    font: 400 12px/1 Mono, ui-monospace, monospace; color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .sizes {
+    position: absolute; right: 14px; bottom: 14px; display: flex; align-items: center; gap: 10px;
+  }
+  .icon {
+    width: 52px; height: 52px; border-radius: 12px; display: grid; place-items: center;
+    background: var(--ink); color: var(--paper); --ground: var(--ink);
+  }
+  .icon svg { width: 64%; }
+  .fav {
+    width: 26px; height: 26px; border-radius: 6px; display: grid; place-items: center;
+    background: var(--paper); color: var(--ink); --ground: var(--paper);
+    box-shadow: 0 0 0 1px var(--hairline);
+  }
+  .fav svg { width: 80%; }
+  .pets .icon { background: var(--paper); color: var(--ink); --ground: var(--paper); box-shadow: 0 0 0 1px var(--hairline); }
+
+  figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 4px 0; }
+  .name { font-weight: 600; font-size: 16px; letter-spacing: -0.01em; }
+  .note { margin: 2px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; max-width: 36ch; }
+  .dl {
+    flex: none; font: 400 12px/1 Mono, ui-monospace, monospace; color: var(--muted);
+    background: none; border: 0; padding: 10px 6px; margin: -10px -6px; cursor: pointer;
+    text-decoration: underline; text-decoration-color: var(--hairline); text-underline-offset: 4px;
+    transition: color 160ms ease, text-decoration-color 160ms ease;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .dl:hover { color: var(--ink); text-decoration-color: currentColor; }
+  }
+
+  footer { padding: 0 0 64px; color: var(--muted); font-size: 13px; }
+
+  /* ---------- Pets: they're awake ---------- */
+  .pet-fill { fill: var(--pet); transition: fill 240ms ease; }
+  .eye { transform-box: fill-box; transform-origin: center; animation: blink 5.2s infinite; }
+  .t8 .eye { animation-delay: 1.7s; animation-duration: 6.1s; }
+  .t9 .eye { animation-delay: 3.1s; animation-duration: 4.7s; }
+  @keyframes blink {
+    0%, 93%, 100% { transform: scaleY(1); }
+    95.5% { transform: scaleY(0.1); }
+  }
+  .look { transition: transform 420ms var(--ease-out); }
+
+  .breathe { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe 3.6s ease-in-out infinite; }
+  @keyframes breathe { 50% { transform: scale(1.025, 0.98); } }
+
+  .hop { transform-box: fill-box; transform-origin: 50% 100%; }
+  .stage.is-hop .hop { animation: hop 560ms var(--ease-out); }
+  @keyframes hop {
+    0% { transform: translateY(0) scale(1, 1); }
+    18% { transform: translateY(0) scale(1.08, 0.9); }
+    45% { transform: translateY(-14%) scale(0.95, 1.06); }
+    75% { transform: translateY(0) scale(1.05, 0.95); }
+    100% { transform: translateY(0) scale(1, 1); }
+  }
+
+  .ear { transform-box: fill-box; transform-origin: 0% 100%; transition: transform 360ms var(--ease-out); }
+  .tail { transform-box: fill-box; transform-origin: 0% 100%; }
+  .stage.is-hop .tail { animation: wag 560ms var(--ease-in-out); }
+  @keyframes wag { 25% { transform: rotate(-14deg); } 60% { transform: rotate(10deg); } }
+  @media (hover: hover) and (pointer: fine) {
+    .t8 .stage:hover .ear { transform: rotate(-24deg) translate(-2px, -1px); }
+  }
+  .pets .stage { cursor: pointer; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .eye, .breathe, .stage.is-hop .hop, .stage.is-hop .tail { animation: none; }
+    .ear, .look { transition: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>round-log<span> nine marks</span></h1>
+      <p class="lede">Three abstract marks, three made of paper and three pets that stay awake while you use the app. Each one is shown large, as a 52&nbsp;pt app icon and at favicon size.</p>
+    </div>
+    <div class="seg" role="group" aria-label="Pet colour">
+      <button type="button" data-pets="accent" aria-pressed="true">Orange pets</button>
+      <button type="button" data-pets="ink" aria-pressed="false">Ink pets</button>
+    </div>
+  </header>
+
+  <section aria-labelledby="h-marks">
+    <div class="group-head">
+      <h2 id="h-marks">Abstract</h2>
+      <p>Solid black, heavy shapes, one gesture each. Every one hides the period from the name.</p>
+    </div>
+    <div class="grid" data-group="marks"></div>
+  </section>
+
+  <section aria-labelledby="h-paper">
+    <div class="group-head">
+      <h2 id="h-paper">Paper</h2>
+      <p>Sheets, cards and a receipt roll: the app as the place where things get written down.</p>
+    </div>
+    <div class="grid" data-group="paper"></div>
+  </section>
+
+  <section aria-labelledby="h-pets" class="pets">
+    <div class="group-head">
+      <h2 id="h-pets">Pets</h2>
+      <p>Small characters that blink, breathe and hop when tapped. Tap one.</p>
+    </div>
+    <div class="grid" data-group="pets"></div>
+  </section>
+
+  <footer>All marks drawn on a 100-unit grid. SVG downloads are solid colour on a transparent ground, with cut-outs filled paper white.</footer>
+</div>
+
+<script>
+/* Each mark is a function of a unique id prefix, returning the inner SVG.
+   Fill is currentColor; knock-outs use var(--ground) so they read on any tile. */
+const G = 'var(--ground)';
+const MARKS = [
+  // ---------- Abstract ----------
+  {
+    group: 'marks', name: 'Bite', note: 'A square with a quarter bitten out leaves an L. The period sits in the bite.',
+    svg: () => `
+      <path d="M14 14H40A46 46 0 0 0 86 60V86H14Z" fill="currentColor" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="73" cy="27" r="10" fill="currentColor"/>`
+  },
+  {
+    group: 'marks', name: 'Quarters', note: 'Four squares give up their inner corners to make an O, with a dot left in the middle.',
+    svg: (id) => `
+      <defs><mask id="${id}"><rect width="100" height="100" fill="#fff"/><circle cx="50" cy="50" r="23" fill="#000"/></mask></defs>
+      <g mask="url(#${id})" fill="currentColor">
+        <rect x="12" y="12" width="35" height="35" rx="5"/><rect x="53" y="12" width="35" height="35" rx="5"/>
+        <rect x="12" y="53" width="35" height="35" rx="5"/><rect x="53" y="53" width="35" height="35" rx="5"/>
+      </g>
+      <circle cx="50" cy="50" r="8" fill="currentColor"/>`
+  },
+  {
+    group: 'marks', name: 'Cursor', note: 'A text cursor with flared ends, followed by a full stop. Writing, then done.',
+    svg: () => `
+      <g transform="translate(-3 0)" fill="currentColor">
+        <path d="M19 14H65A3 3 0 0 1 65 20H64A16 16 0 0 0 48 36V64A16 16 0 0 0 64 80H65A3 3 0 0 1 65 86H19A3 3 0 0 1 19 80H20A16 16 0 0 0 36 64V36A16 16 0 0 0 20 20H19A3 3 0 0 1 19 14Z"/>
+        <circle cx="83" cy="79" r="7"/>
+      </g>`
+  },
+  // ---------- Paper ----------
+  {
+    group: 'paper', name: 'Dog-ear', note: 'A sheet with its corner folded down and two lines written. The second ends in a period.',
+    svg: () => `
+      <path d="M22 18A4 4 0 0 1 26 14H58L78 34V82A4 4 0 0 1 74 86H26A4 4 0 0 1 22 82Z" fill="currentColor"/>
+      <path d="M58 14V34H78Z" fill="currentColor" stroke="${G}" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M33 56H67M33 70H51" stroke="${G}" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="61" cy="70" r="3.6" fill="${G}"/>`
+  },
+  {
+    group: 'paper', name: 'Index', note: 'Three cards filed one in front of the other. Each entry gets its own card.',
+    svg: () => `
+      <g fill="currentColor" stroke="${G}" stroke-width="4">
+        <rect x="30" y="18" width="58" height="40" rx="6"/>
+        <rect x="21" y="31" width="58" height="40" rx="6"/>
+        <rect x="12" y="44" width="58" height="40" rx="6"/>
+      </g>
+      <path d="M23 64H49" stroke="${G}" stroke-width="5.5" stroke-linecap="round"/>`
+  },
+  {
+    group: 'paper', name: 'Receipt', note: 'A torn-off strip feeding from its roll. A log that keeps printing.',
+    svg: () => `
+      <path d="M26 58V20L32.5 14L39 20L45.5 14L52 20L58.5 14L65 20L71.5 14L78 20V58Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" transform="translate(-2 0)"/>
+      <path d="M34 32H66M34 44H56" stroke="${G}" stroke-width="5" stroke-linecap="round" transform="translate(-2 0)"/>
+      <rect x="16" y="63" width="68" height="22" rx="11" fill="currentColor"/>
+      <path d="M28 74H72" stroke="${G}" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>`
+  },
+  // ---------- Pets ----------
+  {
+    group: 'pets', name: 'Dot', note: 'The full stop from the name, given legs. Hops when something gets saved.',
+    svg: () => `
+      <g class="hop"><g class="breathe">
+        <rect x="38" y="74" width="7" height="12" rx="3.5" class="pet-fill"/>
+        <rect x="55" y="74" width="7" height="12" rx="3.5" class="pet-fill"/>
+        <circle cx="50" cy="52" r="29" class="pet-fill"/>
+        <g class="look">
+          <ellipse class="eye" cx="41" cy="49" rx="4.2" ry="6.4" fill="${G}"/>
+          <ellipse class="eye" cx="59" cy="49" rx="4.2" ry="6.4" fill="${G}"/>
+        </g>
+      </g></g>`
+  },
+  {
+    group: 'pets', name: 'Memo', note: 'A sheet of paper that folds its corner like an ear when it’s listening.',
+    svg: () => `
+      <g class="hop"><g class="breathe">
+        <rect x="35" y="78" width="7" height="9" rx="3" class="pet-fill"/>
+        <rect x="58" y="78" width="7" height="9" rx="3" class="pet-fill"/>
+        <path d="M24 22A6 6 0 0 1 30 16H60L76 32V76A6 6 0 0 1 70 82H30A6 6 0 0 1 24 76Z" class="pet-fill"/>
+        <path class="ear pet-fill" d="M60 16V32H76Z" stroke="${G}" stroke-width="3.5" stroke-linejoin="round"/>
+        <g class="look">
+          <rect class="eye" x="37" y="44" width="6" height="11" rx="3" fill="${G}"/>
+          <rect class="eye" x="57" y="44" width="6" height="11" rx="3" fill="${G}"/>
+        </g>
+        <path d="M45 64Q50 68 55 64" fill="none" stroke="${G}" stroke-width="3.2" stroke-linecap="round"/>
+      </g></g>`
+  },
+  {
+    group: 'pets', name: 'Bit', note: 'A pixel cat, twelve squares wide. Sits on the home screen and wags when you log.',
+    svg: () => {
+      const rows = [
+        '.#.......#..',
+        '.##.....##..',
+        '.#########..',
+        '.##e###e##..',
+        '.#########..',
+        '.#########..',
+        '.#########..',
+        '..#.#..#.#..',
+      ];
+      const s = 6.5, ox = 11, oy = 24;
+      let body = '', eyes = '';
+      rows.forEach((r, y) => [...r].forEach((c, x) => {
+        if (c === '.') return;
+        const rect = `<rect x="${ox + x * s}" y="${oy + y * s}" width="${s + .6}" height="${s + .6}"`;
+        body += `${rect} class="pet-fill"/>`;
+        if (c === 'e') eyes += `${rect} class="eye" fill="${G}"/>`;
+      }));
+      // Tail: an L of pixels off the back, pivoting at its base.
+      const tail = `<g class="tail"><rect x="${ox + 10*s}" y="${oy + 5*s}" width="${s + .6}" height="${s + .6}" class="pet-fill"/><rect x="${ox + 11*s}" y="${oy + 2*s}" width="${s + .6}" height="${4*s + .6}" class="pet-fill"/></g>`;
+      return `<g class="hop"><g class="breathe">${tail}${body}<g class="look">${eyes}</g></g></g>`;
+    }
+  },
+];
+
+let uid = 0;
+const svgEl = (m) => `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${m.svg('m' + (uid++))}</svg>`;
+
+MARKS.forEach((m, i) => {
+  const n = String(i + 1).padStart(2, '0');
+  const fig = document.createElement('figure');
+  fig.className = `tile t${i + 1}`;
+  fig.innerHTML = `
+    <div class="stage" role="img" aria-label="${m.name} mark">
+      <span class="no">${n}</span>
+      ${svgEl(m)}
+      <div class="sizes"><span class="icon">${svgEl(m)}</span><span class="fav">${svgEl(m)}</span></div>
+    </div>
+    <figcaption>
+      <div><div class="name">${m.name}</div><p class="note">${m.note}</p></div>
+      <button class="dl" type="button" data-i="${i}" aria-label="Download ${m.name} as SVG">SVG</button>
+    </figcaption>`;
+  document.querySelector(`[data-group="${m.group}"]`).append(fig);
+});
+
+// Pets: tap to hop; eyes follow the pointer a little.
+document.querySelectorAll('.pets .stage').forEach((stage) => {
+  stage.addEventListener('click', () => {
+    stage.classList.remove('is-hop'); void stage.offsetWidth; stage.classList.add('is-hop');
+  });
+  stage.addEventListener('animationend', (e) => { if (e.animationName === 'hop') stage.classList.remove('is-hop'); });
+});
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+addEventListener('pointermove', (e) => {
+  if (reduce.matches) return;
+  document.querySelectorAll('.pets .stage > svg').forEach((svg) => {
+    const r = svg.getBoundingClientRect();
+    const dx = (e.clientX - (r.left + r.width / 2)) / innerWidth;
+    const dy = (e.clientY - (r.top + r.height / 2)) / innerHeight;
+    svg.querySelector('.look').style.transform = `translate(${(dx * 6).toFixed(2)}px, ${(dy * 4).toFixed(2)}px)`;
+  });
+}, { passive: true });
+
+// Pet colour toggle.
+document.querySelectorAll('.seg button').forEach((b) => b.addEventListener('click', () => {
+  document.documentElement.dataset.pets = b.dataset.pets;
+  document.querySelectorAll('.seg button').forEach((x) => x.setAttribute('aria-pressed', x === b));
+}));
+
+// SVG download: solid colours on a transparent ground; cut-outs are paper white.
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('.dl'); if (!b) return;
+  const m = MARKS[+b.dataset.i];
+  const fill = m.group === 'pets' ? (document.documentElement.dataset.pets === 'ink' ? '#111111' : '#EE7A2F') : '#111111';
+  const src = `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" color="${fill}">${m.svg('x')}</svg>`
+    .replaceAll('var(--ground)', '#FBFBFA')
+    .replaceAll('class="pet-fill"', `fill="${fill}"`)
+    .replace(/ class="[^"]*"/g, '');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([src], { type: 'image/svg+xml' }));
+  a.download = `round-log-${String(+b.dataset.i + 1).padStart(2, '0')}-${m.name.toLowerCase()}.svg`;
+  a.click(); URL.revokeObjectURL(a.href);
+});
+</script>
+</body>
+</html>
