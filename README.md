@@ -41,6 +41,8 @@ SwiftUI and SwiftData (iOS 17+, Liquid Glass on iOS 26), with Supabase for sign-
 
 Everything saves on the phone first. Changes wait in an outbox and sync to Supabase when there's a connection, and the newest edit wins. On the server, row-level security keeps each account's data private.
 
+<img src="docs/schema.svg" alt="Database schema">
+
 ## License
 
 MIT

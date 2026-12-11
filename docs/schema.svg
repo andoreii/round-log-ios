@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1118" viewBox="0 0 1460 1118">
+<style>.t{font:600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1A1A1A} .s{font:400 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8A8883} .c{font:400 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#1A1A1A} .y{font:400 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#9A9893} .k{font:600 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.04em} .l{font:400 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#55534F} .h{font:600 22px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1A1A1A} .e{fill:none;stroke:#A9A7A1;stroke-width:1.4}</style>
+<defs><marker id="many" viewBox="0 0 12 14" refX="12" refY="7" markerWidth="12" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 7 L12 1 M0 7 L12 7 M0 7 L12 13" fill="none" stroke="#A9A7A1" stroke-width="1.4"/></marker><marker id="one" viewBox="0 0 12 14" refX="12" refY="7" markerWidth="12" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M6 1 L6 13" fill="none" stroke="#A9A7A1" stroke-width="1.4"/></marker></defs>
+<rect width="1460" height="1118" fill="#FAFAF8"/>
+<text class="h" x="40" y="54">round-log database</text>
+<text class="s" x="1420" y="54" text-anchor="end" style="font-size:13px">Postgres on Supabase</text>
+<path class="e" d="M40 460.0 H20 V146.0 H40" marker-start="url(#one)" marker-end="url(#one)"/>
+<path class="e" d="M340 460.0 H372 V170.0 H400" marker-start="url(#one)" marker-end="url(#many)"/>
+<path class="e" d="M340 460.0 H372 V560.0 H400" marker-start="url(#one)" marker-end="url(#many)"/>
+<path class="e" d="M400 146.0 H384 V584.0 H400" marker-start="url(#one)" marker-end="url(#many)"/>
+<path class="e" d="M700 146.0 H730 V146.0 H760" marker-start="url(#one)" marker-end="url(#many)"/>
+<path class="e" d="M700 146.0 H730 V296.0 H760" marker-start="url(#one)" marker-end="url(#many)"/>
+<path class="e" d="M1060 170.0 H1090 V240.0 H1120" marker-start="url(#one)" marker-end="url(#many)"/>
+<path class="e" d="M1060 320.0 H1090 V264.0 H1120" marker-start="url(#one)" marker-end="url(#many)"/>
+<path class="e" d="M700 536.0 H730 V536.0 H760" marker-start="url(#one)" marker-end="url(#many)"/>
+<path class="e" d="M700 536.0 H730 V666.0 H760" marker-start="url(#one)" marker-end="url(#many)"/>
+<path class="e" d="M1060 690.0 H1090 V690.0 H1120" marker-start="url(#one)" marker-end="url(#many)"/>
+<g><rect x="40" y="96" width="300" height="238" rx="12" fill="#FFFFFF" stroke="#E2E0DB"/>
+<path d="M40 108 a12 12 0 0 1 12 -12 H328 a12 12 0 0 1 12 12 V134 H40 Z" fill="#EFEEEA"/>
+<line x1="40" y1="134" x2="340" y2="134" stroke="#E2E0DB"/>
+<text class="t" x="54" y="121">profiles</text>
+<text class="k" x="54" y="149.5" fill="#E0702A">PK</text>
+<text class="k" x="73" y="149.5" fill="#7C8A96">FK</text>
+<text class="c" x="96" y="150.0">id</text>
+<text class="y" x="326" y="150.0" text-anchor="end">uuid</text>
+<text class="c" x="96" y="174.0">name</text>
+<text class="y" x="326" y="174.0" text-anchor="end">text</text>
+<text class="c" x="96" y="198.0">handicap</text>
+<text class="y" x="326" y="198.0" text-anchor="end">numeric</text>
+<text class="c" x="96" y="222.0">photo_crop_scale</text>
+<text class="y" x="326" y="222.0" text-anchor="end">real</text>
+<text class="c" x="96" y="246.0">photo_crop_x</text>
+<text class="y" x="326" y="246.0" text-anchor="end">real</text>
+<text class="c" x="96" y="270.0">photo_crop_y</text>
+<text class="y" x="326" y="270.0" text-anchor="end">real</text>
+<text class="c" x="96" y="294.0">has_photo</text>
+<text class="y" x="326" y="294.0" text-anchor="end">bool</text>
+<text class="c" x="96" y="318.0">updated_at</text>
+<text class="y" x="326" y="318.0" text-anchor="end">timestamptz</text>
+</g>
+<g><rect x="40" y="410" width="300" height="70" rx="12" fill="#FFFFFF" stroke="#E2E0DB"/>
+<path d="M40 422 a12 12 0 0 1 12 -12 H328 a12 12 0 0 1 12 12 V448 H40 Z" fill="#EFEEEA"/>
+<line x1="40" y1="448" x2="340" y2="448" stroke="#E2E0DB"/>
+<text class="t" x="54" y="435">auth.users</text>
+<text class="s" x="326" y="435" text-anchor="end">Supabase Auth</text>
+<text class="k" x="54" y="463.5" fill="#E0702A">PK</text>
+<text class="c" x="96" y="464.0">id</text>
+<text class="y" x="326" y="464.0" text-anchor="end">uuid</text>
+</g>
+<g><rect x="400" y="96" width="300" height="310" rx="12" fill="#FFFFFF" stroke="#E2E0DB"/>
+<path d="M400 108 a12 12 0 0 1 12 -12 H688 a12 12 0 0 1 12 12 V134 H400 Z" fill="#F6EEE6"/>
+<line x1="400" y1="134" x2="700" y2="134" stroke="#E2E0DB"/>
+<text class="t" x="414" y="121">courses</text>
+<text class="k" x="414" y="149.5" fill="#E0702A">PK</text>
+<text class="c" x="456" y="150.0">id</text>
+<text class="y" x="686" y="150.0" text-anchor="end">uuid</text>
+<text class="k" x="414" y="173.5" fill="#7C8A96">FK</text>
+<text class="c" x="456" y="174.0">user_id</text>
+<text class="y" x="686" y="174.0" text-anchor="end">uuid</text>
+<text class="c" x="456" y="198.0">name</text>
+<text class="y" x="686" y="198.0" text-anchor="end">text</text>
+<text class="c" x="456" y="222.0">place</text>
+<text class="y" x="686" y="222.0" text-anchor="end">text</text>
+<text class="c" x="456" y="246.0">hole_count</text>
+<text class="y" x="686" y="246.0" text-anchor="end">int2</text>
+<text class="c" x="456" y="270.0">position</text>
+<text class="y" x="686" y="270.0" text-anchor="end">int4</text>
+<text class="c" x="456" y="294.0">has_poster</text>
+<text class="y" x="686" y="294.0" text-anchor="end">bool</text>
+<text class="c" x="456" y="318.0">created_at</text>
+<text class="y" x="686" y="318.0" text-anchor="end">timestamptz</text>
+<text class="c" x="456" y="342.0">updated_at</text>
+<text class="y" x="686" y="342.0" text-anchor="end">timestamptz</text>
+<text class="c" x="456" y="366.0">deleted_at</text>
+<text class="y" x="686" y="366.0" text-anchor="end">timestamptz</text>
+<text class="c" x="456" y="390.0">server_updated_at</text>
+<text class="y" x="686" y="390.0" text-anchor="end">timestamptz</text>
+</g>
+<g><rect x="760" y="96" width="300" height="118" rx="12" fill="#FFFFFF" stroke="#E2E0DB"/>
+<path d="M760 108 a12 12 0 0 1 12 -12 H1048 a12 12 0 0 1 12 12 V134 H760 Z" fill="#F6EEE6"/>
+<line x1="760" y1="134" x2="1060" y2="134" stroke="#E2E0DB"/>
+<text class="t" x="774" y="121">course_tees</text>
+<text class="k" x="774" y="149.5" fill="#E0702A">PK</text>
+<text class="k" x="793" y="149.5" fill="#7C8A96">FK</text>
+<text class="c" x="816" y="150.0">course_id</text>
+<text class="y" x="1046" y="150.0" text-anchor="end">uuid</text>
+<text class="k" x="774" y="173.5" fill="#E0702A">PK</text>
+<text class="c" x="816" y="174.0">name</text>
+<text class="y" x="1046" y="174.0" text-anchor="end">text</text>
+<text class="c" x="816" y="198.0">position</text>
+<text class="y" x="1046" y="198.0" text-anchor="end">int2</text>
+</g>
+<g><rect x="760" y="246" width="300" height="142" rx="12" fill="#FFFFFF" stroke="#E2E0DB"/>
+<path d="M760 258 a12 12 0 0 1 12 -12 H1048 a12 12 0 0 1 12 12 V284 H760 Z" fill="#F6EEE6"/>
+<line x1="760" y1="284" x2="1060" y2="284" stroke="#E2E0DB"/>
+<text class="t" x="774" y="271">course_holes</text>
+<text class="k" x="774" y="299.5" fill="#E0702A">PK</text>
+<text class="k" x="793" y="299.5" fill="#7C8A96">FK</text>
+<text class="c" x="816" y="300.0">course_id</text>
+<text class="y" x="1046" y="300.0" text-anchor="end">uuid</text>
+<text class="k" x="774" y="323.5" fill="#E0702A">PK</text>
+<text class="c" x="816" y="324.0">number</text>
+<text class="y" x="1046" y="324.0" text-anchor="end">int2</text>
+<text class="c" x="816" y="348.0">par</text>
+<text class="y" x="1046" y="348.0" text-anchor="end">int2</text>
+<text class="c" x="816" y="372.0">handicap</text>
+<text class="y" x="1046" y="372.0" text-anchor="end">int2</text>
+</g>
+<g><rect x="1120" y="166" width="300" height="142" rx="12" fill="#FFFFFF" stroke="#E2E0DB"/>
+<path d="M1120 178 a12 12 0 0 1 12 -12 H1408 a12 12 0 0 1 12 12 V204 H1120 Z" fill="#F6EEE6"/>
+<line x1="1120" y1="204" x2="1420" y2="204" stroke="#E2E0DB"/>
+<text class="t" x="1134" y="191">course_hole_yards</text>
+<text class="k" x="1134" y="219.5" fill="#E0702A">PK</text>
+<text class="k" x="1153" y="219.5" fill="#7C8A96">FK</text>
+<text class="c" x="1176" y="220.0">course_id</text>
+<text class="y" x="1406" y="220.0" text-anchor="end">uuid</text>
+<text class="k" x="1134" y="243.5" fill="#E0702A">PK</text>
+<text class="k" x="1153" y="243.5" fill="#7C8A96">FK</text>
+<text class="c" x="1176" y="244.0">tee</text>
+<text class="y" x="1406" y="244.0" text-anchor="end">text</text>
+<text class="k" x="1134" y="267.5" fill="#E0702A">PK</text>
+<text class="k" x="1153" y="267.5" fill="#7C8A96">FK</text>
+<text class="c" x="1176" y="268.0">number</text>
+<text class="y" x="1406" y="268.0" text-anchor="end">int2</text>
+<text class="c" x="1176" y="292.0">yards</text>
+<text class="y" x="1406" y="292.0" text-anchor="end">int2</text>
+</g>
+<g><rect x="400" y="486" width="300" height="334" rx="12" fill="#FFFFFF" stroke="#E2E0DB"/>
+<path d="M400 498 a12 12 0 0 1 12 -12 H688 a12 12 0 0 1 12 12 V524 H400 Z" fill="#E9EFF3"/>
+<line x1="400" y1="524" x2="700" y2="524" stroke="#E2E0DB"/>
+<text class="t" x="414" y="511">rounds</text>
+<text class="k" x="414" y="539.5" fill="#E0702A">PK</text>
+<text class="c" x="456" y="540.0">id</text>
+<text class="y" x="686" y="540.0" text-anchor="end">uuid</text>
+<text class="k" x="414" y="563.5" fill="#7C8A96">FK</text>
+<text class="c" x="456" y="564.0">user_id</text>
+<text class="y" x="686" y="564.0" text-anchor="end">uuid</text>
+<text class="k" x="414" y="587.5" fill="#7C8A96">FK</text>
+<text class="c" x="456" y="588.0">course_id</text>
+<text class="y" x="686" y="588.0" text-anchor="end">uuid</text>
+<text class="c" x="456" y="612.0">played_at</text>
+<text class="y" x="686" y="612.0" text-anchor="end">timestamptz</text>
+<text class="c" x="456" y="636.0">tees</text>
+<text class="y" x="686" y="636.0" text-anchor="end">text</text>
+<text class="c" x="456" y="660.0">holes_played</text>
+<text class="y" x="686" y="660.0" text-anchor="end">text</text>
+<text class="c" x="456" y="684.0">mode</text>
+<text class="y" x="686" y="684.0" text-anchor="end">text</text>
+<text class="c" x="456" y="708.0">round_type</text>
+<text class="y" x="686" y="708.0" text-anchor="end">text</text>
+<text class="c" x="456" y="732.0">notes</text>
+<text class="y" x="686" y="732.0" text-anchor="end">text</text>
+<text class="c" x="456" y="756.0">updated_at</text>
+<text class="y" x="686" y="756.0" text-anchor="end">timestamptz</text>
+<text class="c" x="456" y="780.0">deleted_at</text>
+<text class="y" x="686" y="780.0" text-anchor="end">timestamptz</text>
+<text class="c" x="456" y="804.0">server_updated_at</text>
+<text class="y" x="686" y="804.0" text-anchor="end">timestamptz</text>
+</g>
+<g><rect x="760" y="486" width="300" height="94" rx="12" fill="#FFFFFF" stroke="#E2E0DB"/>
+<path d="M760 498 a12 12 0 0 1 12 -12 H1048 a12 12 0 0 1 12 12 V524 H760 Z" fill="#E9EFF3"/>
+<line x1="760" y1="524" x2="1060" y2="524" stroke="#E2E0DB"/>
+<text class="t" x="774" y="511">round_conditions</text>
+<text class="k" x="774" y="539.5" fill="#E0702A">PK</text>
+<text class="k" x="793" y="539.5" fill="#7C8A96">FK</text>
+<text class="c" x="816" y="540.0">round_id</text>
+<text class="y" x="1046" y="540.0" text-anchor="end">uuid</text>
+<text class="k" x="774" y="563.5" fill="#E0702A">PK</text>
+<text class="c" x="816" y="564.0">condition</text>
+<text class="y" x="1046" y="564.0" text-anchor="end">text</text>
+</g>
+<g><rect x="760" y="616" width="300" height="382" rx="12" fill="#FFFFFF" stroke="#E2E0DB"/>
+<path d="M760 628 a12 12 0 0 1 12 -12 H1048 a12 12 0 0 1 12 12 V654 H760 Z" fill="#E9EFF3"/>
+<line x1="760" y1="654" x2="1060" y2="654" stroke="#E2E0DB"/>
+<text class="t" x="774" y="641">round_holes</text>
+<text class="k" x="774" y="669.5" fill="#E0702A">PK</text>
+<text class="k" x="793" y="669.5" fill="#7C8A96">FK</text>
+<text class="c" x="816" y="670.0">round_id</text>
+<text class="y" x="1046" y="670.0" text-anchor="end">uuid</text>
+<text class="k" x="774" y="693.5" fill="#E0702A">PK</text>
+<text class="c" x="816" y="694.0">number</text>
+<text class="y" x="1046" y="694.0" text-anchor="end">int2</text>
+<text class="c" x="816" y="718.0">par</text>
+<text class="y" x="1046" y="718.0" text-anchor="end">int2</text>
+<text class="c" x="816" y="742.0">strokes</text>
+<text class="y" x="1046" y="742.0" text-anchor="end">int2</text>
+<text class="c" x="816" y="766.0">putts</text>
+<text class="y" x="1046" y="766.0" text-anchor="end">int2</text>
+<text class="c" x="816" y="790.0">tee_x</text>
+<text class="y" x="1046" y="790.0" text-anchor="end">real</text>
+<text class="c" x="816" y="814.0">tee_y</text>
+<text class="y" x="1046" y="814.0" text-anchor="end">real</text>
+<text class="c" x="816" y="838.0">tee_label</text>
+<text class="y" x="1046" y="838.0" text-anchor="end">text</text>
+<text class="c" x="816" y="862.0">tee_penalty</text>
+<text class="y" x="1046" y="862.0" text-anchor="end">text</text>
+<text class="c" x="816" y="886.0">approach_x</text>
+<text class="y" x="1046" y="886.0" text-anchor="end">real</text>
+<text class="c" x="816" y="910.0">approach_y</text>
+<text class="y" x="1046" y="910.0" text-anchor="end">real</text>
+<text class="c" x="816" y="934.0">approach_label</text>
+<text class="y" x="1046" y="934.0" text-anchor="end">text</text>
+<text class="c" x="816" y="958.0">approach_yards</text>
+<text class="y" x="1046" y="958.0" text-anchor="end">int2</text>
+<text class="c" x="816" y="982.0">penalty_strokes</text>
+<text class="y" x="1046" y="982.0" text-anchor="end">int2</text>
+</g>
+<g><rect x="1120" y="616" width="300" height="118" rx="12" fill="#FFFFFF" stroke="#E2E0DB"/>
+<path d="M1120 628 a12 12 0 0 1 12 -12 H1408 a12 12 0 0 1 12 12 V654 H1120 Z" fill="#E9EFF3"/>
+<line x1="1120" y1="654" x2="1420" y2="654" stroke="#E2E0DB"/>
+<text class="t" x="1134" y="641">round_hole_penalties</text>
+<text class="k" x="1134" y="669.5" fill="#E0702A">PK</text>
+<text class="k" x="1153" y="669.5" fill="#7C8A96">FK</text>
+<text class="c" x="1176" y="670.0">round_id</text>
+<text class="y" x="1406" y="670.0" text-anchor="end">uuid</text>
+<text class="k" x="1134" y="693.5" fill="#E0702A">PK</text>
+<text class="k" x="1153" y="693.5" fill="#7C8A96">FK</text>
+<text class="c" x="1176" y="694.0">number</text>
+<text class="y" x="1406" y="694.0" text-anchor="end">int2</text>
+<text class="k" x="1134" y="717.5" fill="#E0702A">PK</text>
+<text class="c" x="1176" y="718.0">type</text>
+<text class="y" x="1406" y="718.0" text-anchor="end">text</text>
+</g>
+<text class="l" x="40" y="1054">Every table has row-level security: a signed-in user can only read and write their own rows. Course posters and profile photos sit in Storage under a folder per user.</text>
+<text class="l" x="40" y="1076">updated_at is the phone's edit time (newest edit wins) · server_updated_at is set by a trigger and used as the sync cursor · deleted_at marks a soft delete.</text>
+</svg>
